@@ -53,7 +53,7 @@ Requirements
 
 - Python 3.10 or newer
 - Groq API key
-- OpenAI API key (only when image generation is enabled)
+- Cloudflare Workers Ai (for image generation)
 - Internet connection
 
 Note: API usage may involve separate charges depending on the provider and account credits.
@@ -62,7 +62,7 @@ Installation and Setup
 
 1. Clone the Repository
 
-git clone https://github.com/NoorAminaBhutto/one-idea-three-posts.git
+git clone https://github.com/NoorAminaBhutto/skillup-ai-social-media-agent/tree/main
 
 2. Open the Project Folder
 
