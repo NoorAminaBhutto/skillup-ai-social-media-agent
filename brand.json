@@ -1,0 +1,8 @@
+{
+  "name": "SkillUp",
+  "audience": "Students and beginners interested in programming, artificial intelligence and practical technology skills.",
+  "purpose": "Make technology learning approachable and encourage learners to build practical skills through projects.",
+  "voice": "Friendly, clear, encouraging, student-focused and professional. Use simple language and practical explanations.",
+  "avoid": ["guaranteed job", "100% job placement", "instant success", "get rich quick", "fake certificate"],
+  "call_to_action": "Start learning"
+}
